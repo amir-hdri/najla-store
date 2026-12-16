@@ -1,4 +1,9 @@
-# NAJLA
+# NAJLA — فروشگاه تخصصی خرما و میوه
+
+[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![React](https://img.shields.io/badge/React-Vite%20SPA-61DAFB?logo=react&logoColor=black)](https://react.dev/)
+[![Express](https://img.shields.io/badge/API-Express%20%2B%20SQLite-000000?logo=express&logoColor=white)](https://expressjs.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 فروشگاه تخصصی خرما و میوه (فارسی، راست‌به‌چپ) — SPA با React + Vite + Tailwind، پس‌زمینه‌ی Express + SQLite.
 
@@ -7,7 +12,8 @@
 Requires **Node.js ≥ 22.5** (the API uses the built-in `node:sqlite` module).
 
 ```bash
-cd projects/dates-fruits-store
+git clone https://github.com/amir-hdri/najla-store.git
+cd najla-store
 npm install          # once — express, bcryptjs, jsonwebtoken
 npm run build        # build the React client → client/dist
 npm start            # http://localhost:3000
